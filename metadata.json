@@ -1,0 +1,6 @@
+{
+  "name": "Painel Gestão Rancho",
+  "description": "Painel inteligente de controle de reservas, faturamento e canais de marketing para rancho de temporada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
